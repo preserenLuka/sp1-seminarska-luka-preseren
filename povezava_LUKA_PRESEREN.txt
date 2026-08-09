@@ -1,1 +1,1 @@
-TUKAJ_VPISI_URL_DO_OBJAVLJENE_STRANI
+https://sp1-seminarska-luka-preseren-production.up.railway.app/

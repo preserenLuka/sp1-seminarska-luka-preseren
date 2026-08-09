@@ -70,7 +70,7 @@ require_once 'header.php';
                 <label for="sporocilo" class="form-label">Sporočilo</label>
                 <textarea class="form-control" id="sporocilo" name="sporocilo" rows="5" required><?php echo htmlspecialchars($sporocilo); ?></textarea>
             </div>
-            <button type="submit" class="btn btn-primary">Pošlji</button>
+            <button type="submit" class="btn btn-primary">Potrditev</button>
         </form>
     </section>
 </main>

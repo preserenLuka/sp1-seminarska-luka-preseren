@@ -16,6 +16,7 @@ Glavne datoteke:
 - `o-meni.php`
 - `opravila.php`
 - `kontakt.php`
+- `nastavitve.php`
 - `header.php`, `footer.php`, `menu.php`
 - `css/stil.css`
 - `js/skripta.js`
